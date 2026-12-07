@@ -13,17 +13,29 @@
 		{
 			"matchUpdateTypes": ["minor", "patch", "pin", "digest"],
 			"automerge": true,
-			"automergeType": "branch"
+			"automergeType": "pr"
 		},
 		{
 			"matchDepTypes": ["devDependencies"],
 			"automerge": true,
-			"automergeType": "branch"
+			"automergeType": "pr"
 		},
 		{
 			"matchUpdateTypes": ["minor", "patch"],
 			"groupName": "weekly-minor-patch-updates"
+		},
+		{
+			"description": "Keep the TypeScript compiler API required by SvelteKit and svelte-check until TypeScript 7 is supported",
+			"matchManagers": ["npm"],
+			"matchPackageNames": ["typescript"],
+			"allowedVersions": "<7.0.0"
+		},
+		{
+			"description": "Keep the action compatible with Changesets CLI v2 until the release workflow migrates to CLI v3",
+			"matchManagers": ["github-actions"],
+			"matchPackageNames": ["changesets/action"],
+			"allowedVersions": "<2.0.0"
 		}
 	],
-	"platformAutomerge": true
+	"platformAutomerge": false
 }
