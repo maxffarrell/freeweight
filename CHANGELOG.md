@@ -1,5 +1,11 @@
 # freeweight
 
+## 0.3.5
+
+### Patch Changes
+
+- Refresh application dependencies in the released image.
+
 ## 0.3.4
 
 ### Patch Changes
