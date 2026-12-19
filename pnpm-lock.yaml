@@ -79,8 +79,8 @@ importers:
         specifier: 3.12.4
         version: 3.12.4
       '@lucide/svelte':
-        specifier: 1.92.0
-        version: 1.92.0(svelte@5.61.1(@typescript-eslint/types@8.76.0))
+        specifier: 1.93.0
+        version: 1.93.0(svelte@5.61.1(@typescript-eslint/types@8.76.0))
       '@sveltejs/adapter-node':
         specifier: 6.0.7
         version: 6.0.7(@sveltejs/kit@3.5.3(@sveltejs/vite-plugin-svelte@7.3.3(svelte@5.61.1(@typescript-eslint/types@8.76.0))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)))(svelte@5.61.1(@typescript-eslint/types@8.76.0))(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15)))(vite@8.4.4(@types/node@26.6.12)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))
@@ -953,8 +953,8 @@ packages:
   '@levischuck/tiny-cbor@0.2.13':
     resolution: {integrity: sha512-cGi6gJbe8/gC11KLNeBSUlq6jyuPTO4xQWka+8xn3m3JROdW062nu/x156z/7N4TnhMMBKSNOOpNw7++prLr5Q==}
 
-  '@lucide/svelte@1.92.0':
-    resolution: {integrity: sha512-dcz3GF3CRZ16nEGV4wp8XwZNvoJLr8ccqKu3+XSn2DlYbWU6AL7C1CfCGfz9txtKX/REC9D+M5fBby5piY/Big==}
+  '@lucide/svelte@1.93.0':
+    resolution: {integrity: sha512-d/K7R6//kDaGUKm/SP4rr5tExkt+2NuFGev/wFeCoN77VfHCJIiXPm+IalDZwwG+MwiUHrBdgqsPV1XTgJdz+g==}
     peerDependencies:
       svelte: ^5
 
@@ -4163,7 +4163,7 @@ snapshots:
 
   '@levischuck/tiny-cbor@0.2.13': {}
 
-  '@lucide/svelte@1.92.0(svelte@5.61.1(@typescript-eslint/types@8.76.0))':
+  '@lucide/svelte@1.93.0(svelte@5.61.1(@typescript-eslint/types@8.76.0))':
     dependencies:
       svelte: 5.61.1(@typescript-eslint/types@8.76.0)
 
