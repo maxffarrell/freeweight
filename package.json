@@ -28,7 +28,7 @@
 		"@eslint/js": "10.0.1",
 		"@fontsource-variable/geist": "5.3.1",
 		"@internationalized/date": "3.12.4",
-		"@lucide/svelte": "1.93.0",
+		"@lucide/svelte": "1.94.0",
 		"@sveltejs/adapter-node": "6.0.7",
 		"@sveltejs/kit": "3.5.3",
 		"@sveltejs/vite-plugin-svelte": "7.3.3",
